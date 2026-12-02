@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "checks": {
+    "authorship": {
+      "pass": true,
+      "detail": "main.ts sha b9e607b7 != starter a49a31dd; 54 lines"
+    },
+    "dossier": {
+      "pass": true,
+      "detail": "dossier 498968 B sha 2678e8ea, byte-identical x2, mode 0644, 4 screenshot shas match"
+    },
+    "game_files": {
+      "pass": true,
+      "detail": "13 files, 43549 B, longest path 14 B"
+    },
+    "hud": {
+      "pass": true,
+      "detail": "31/31 strings present"
+    },
+    "no_network": {
+      "pass": true,
+      "detail": "0 hits"
+    },
+    "references": {
+      "pass": true,
+      "detail": "all relative"
+    },
+    "screenshots": {
+      "pass": true,
+      "detail": "4/4, 1-cover.jpg 108707 B, 2-decision.jpg 85715 B, 3-gameover.jpg 84283 B, 4-moment.jpg 60108 B"
+    },
+    "sim": {
+      "pass": true,
+      "detail": "sim: 75 passed, 0 failed"
+    }
+  }
+}

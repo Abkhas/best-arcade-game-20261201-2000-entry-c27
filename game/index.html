@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>VOID AUCTION</title>
+<style>html,body{margin:0;background:#0B0B12}canvas{display:block;margin:0 auto}</style>
+</head>
+<body>
+<canvas id="game" tabindex="0"></canvas>
+<script type="module">
+import { createGame } from "./src/main.js";
+const game = createGame(document.getElementById("game"));
+game.frame();
+let last = performance.now();
+function loop(now) {
+  game.tick((now - last) / 1000);
+  last = now;
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>
